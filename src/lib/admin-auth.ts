@@ -41,7 +41,7 @@ export async function requireSession(request?: Request, json = true) {
 
 export async function requireAdmin(request?: Request) {
   const session = await requireSession(request);
-  if (session.user.role !== "admin")
+  if (session.user.role !== "admin")组 88089.svg
     throw new RequestError("需要管理员权限", 403);
   return session;
 }
